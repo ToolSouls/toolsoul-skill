@@ -1,8 +1,10 @@
-# 器灵 AI Skills
+# 器灵AI开放平台官方 Skills
+
+> 由 [器灵AI开放平台](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=toolsoul-skill)（ToolSouls）维护。
 
 帮助 AI 编程助手为现有工程接入器灵软件授权和开放 API。每个 Skill 是可读取的工作说明与必要参考资料，按 Agent Skills 的 `SKILL.md` 结构组织。
 
-[官网](https://toolsoul.daniu7.cn) · [在线开发文档](https://867fas1f7s.apifox.cn/) · [Python SDK](https://github.com/ToolSouls/toolsoul-sdk-python)
+[官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=toolsoul-skill) · [开放 API](https://toolsoul.daniu7.cn/apis?utm_source=github&utm_medium=repo_readme&utm_campaign=toolsoul-skill) · [在线开发文档](https://867fas1f7s.apifox.cn/) · [Python SDK](https://github.com/ToolSouls/toolsoul-sdk-python)
 
 ## 当前 Skill
 
